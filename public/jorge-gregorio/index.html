@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f6f0">
   <title>Jorge Gregorio García Heras | Professional portfolio</title>
-  <meta name="description" content="Selected work in treasury, business development and community building by Jorge Gregorio García Heras, with an interactive student housing finance case.">
+  <meta name="description" content="Selected work in treasury, business development and community building by Jorge Gregorio García Heras.">
   <link rel="canonical" href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/">
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="portfolio.css">
-  <script defer src="finance.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -18,7 +17,7 @@
     <div class="wrap mast">
       <a class="brand" href="#top" aria-label="Jorge Gregorio García Heras, back to top"><span class="monogram" aria-hidden="true">JG</span><span>Professional portfolio</span></a>
       <nav aria-label="Portfolio navigation">
-        <a href="#projects">Projects</a><a href="#finance">Finance case</a><a href="#international">International</a><a class="nav-pdf" href="Jorge_Gregorio_Garcia_Heras_Portfolio.pdf" download>PDF <span aria-hidden="true">↓</span></a>
+        <a href="#projects">Projects</a><a href="#international">International</a><a class="nav-pdf" href="Jorge_Gregorio_Garcia_Heras_Portfolio.pdf" download>PDF <span aria-hidden="true">↓</span></a>
       </nav>
     </div>
   </header>
@@ -69,7 +68,7 @@
           <p class="personal"><strong>Outside work</strong> I played youth football for Atlético de Madrid and Getafe. These days I run cross-country.</p>
         </div>
       </section>
-      <div class="print-foot"><a href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/">Open the online portfolio →</a><span>1 / 3</span></div>
+      <div class="print-foot"><a href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/">Open the online portfolio →</a><span>1 / 2</span></div>
     </div>
 
     <section class="sheet projects" id="projects" aria-labelledby="projects-title">
@@ -104,67 +103,7 @@
           </article>
         </div>
       </div>
-      <div class="print-foot"><a href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/#projects">View projects online →</a><span>2 / 3</span></div>
-    </section>
-
-    <section class="sheet finance" id="finance" aria-labelledby="finance-title">
-      <div class="print-head"><span>Jorge Gregorio García Heras</span><span>Professional portfolio</span></div>
-      <div class="wrap">
-        <div class="finance-top">
-          <div class="section-heading"><p class="eyebrow ruled">Finance work sample · Simulated data</p><h2 id="finance-title">Why was October €1,686 below plan?</h2></div>
-          <p class="case-intro">This exercise uses two fictional student residences. Together they earned €186 less rent and spent €1,500 more than planned in October. That left €1,686 less operating income, the amount left after paying the costs of running the residences.</p>
-        </div>
-        <div class="case-grid">
-          <div class="bridge">
-            <p class="minor-title">October operating income · Both residences</p>
-            <div class="bridge-total"><span>Planned</span><strong>€176,545</strong></div>
-            <table class="drivers">
-              <caption>Change from budget by driver</caption>
-              <thead><tr><th scope="col">Driver</th><th scope="col" class="bar-col"><span class="sr-only">Relative effect</span></th><th scope="col" class="amount">Effect</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Fewer nights sold</th><td class="bar-col"><span class="rail"><i class="negative volume"></i></span></td><td class="amount">−€3,627</td></tr>
-                <tr><th scope="row">Higher rent per night</th><td class="bar-col"><span class="rail"><i class="positive rates"></i></span></td><td class="amount">+€3,441</td></tr>
-                <tr><th scope="row">Higher running costs</th><td class="bar-col"><span class="rail"><i class="negative costs"></i></span></td><td class="amount">−€1,500</td></tr>
-              </tbody>
-            </table>
-            <div class="bridge-total actual"><span>Actual</span><strong>€174,859</strong></div>
-            <p class="bridge-note">€1,686 below budget <span>· October 2026</span></p>
-          </div>
-          <div class="case-reading">
-            <h3>Which costs should we look into?</h3>
-            <p>Higher nightly rents made up most of the lost bookings. Costs explain the larger gap. Residence A spent €2,500 more than planned and Residence B spent €1,000 less.</p>
-            <p>I would ask A’s manager which costs were one-offs and check how many beds were booked for November before changing the full-year forecast.</p>
-            <a class="textlink" data-public-file="student-housing-model.xlsx" href="student-housing-model.xlsx" download>Download the Excel model <span class="filetype">XLSX</span></a>
-          </div>
-        </div>
-        <div class="sensitivity">
-          <div><p class="minor-title">November scenario · Residence A</p><h3>What if we sell more nights in November?</h3>
-            <p>One student staying one night uses one bed-night. Ten students staying two nights each use 20. Each extra night sold brings in €35.60. The model holds costs fixed, so that rent also increases operating income.</p>
-            <p class="screen-instruction">Move the slider to see how extra nights at Residence A change the annual result for both residences.</p></div>
-          <div class="model-interaction">
-            <div class="slider-label"><label for="nights">Extra nights sold in November</label><output id="night-count" for="nights">0</output></div>
-            <input type="range" id="nights" min="0" max="480" step="1" value="0" aria-describedby="capacity">
-            <div class="range-ends"><span>0</span><span>480</span></div>
-            <div class="scenario-result" aria-live="polite" aria-atomic="true">
-              <p class="scenario-formula"><span id="formula-nights">0 nights</span> × €35.60 = <strong id="uplift">€0.00</strong> extra operating income.</p>
-              <dl class="scenario-totals"><div><dt>Original annual forecast</dt><dd>€1,792,204.70</dd></div><div><dt>With these extra nights</dt><dd id="outlook">€1,792,204.70</dd></div></dl>
-            </div>
-            <p id="capacity">The forecast already includes 5,520 of the 6,000 available nights. That leaves 480 more to sell.</p>
-          </div>
-          <div class="print-scenario">
-            <table><caption class="sr-only">Illustrative November occupancy scenarios</caption>
-              <thead><tr><th scope="col">Extra nights in November</th><th scope="col">Extra operating income</th><th scope="col">Annual forecast for both residences</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">0 · As forecast</th><td>€0.00</td><td>€1,792,204.70</td></tr>
-                <tr><th scope="row">107 × €35.60</th><td>+€3,809.20</td><td>€1,796,013.90</td></tr>
-                <tr><th scope="row">480 · Fully booked</th><td>+€17,088.00</td><td>€1,809,292.70</td></tr>
-              </tbody>
-            </table>
-            <p>Residence A’s forecast already includes 5,520 of 6,000 available nights in November. That leaves 480 more to sell.</p>
-          </div>
-        </div>
-      </div>
-      <div class="print-foot"><a href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/#finance">Explore the interactive case →</a><span>3 / 3</span></div>
+      <div class="print-foot"><a href="https://jorgegrego19-collab.github.io/beway-fichas/jorge-gregorio/#projects">View projects online →</a><span>2 / 2</span></div>
     </section>
   </main>
   <footer id="contact">
